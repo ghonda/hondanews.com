@@ -1,0 +1,48 @@
+# Honda News
+
+> Portfólio pessoal de Guilherme Honda, desenvolvedor .NET em São Paulo. A página inicial apresenta o currículo como um jogo de plataforma e também em texto corrido.
+
+"Honda" é o sobrenome do autor. Este projeto não tem relação com a fabricante de veículos Honda.
+
+O jogo é desenhado em canvas; todo o seu conteúdo está resumido abaixo.
+
+### Experiência
+
+- MindMiners, Desenvolvedor .NET (mai 2019 – atual): novas features e manutenção das aplicações MeSeems
+- Negocie Online, Desenvolvedor .NET (nov 2018 – mai 2019): APIs com .NET Core e arquitetura de banco de dados PostgreSQL
+- Fullbar Digital, Desenvolvedor .NET (abr 2018 – nov 2018): APIs para aplicativos mobile, websites com ASP.NET MVC Core e testes unitários
+- Eval Tecnologia, Desenvolvedor C# e C++ (ago 2016 – abr 2018): sistema de assinatura e certificados digitais, suporte a legados e testes integrados
+- Função Informática, Desenvolvedor C# / Delphi (jan 2016 – abr 2016): ASP.NET Web Forms, Windows Forms, Delphi, relatórios para bancos, procedures em SQL Server, documentação e testes
+- Seda College, Dublin (abr 2015 – dez 2015): intercâmbio de imersão em inglês
+- LevelUP! Interactive S.A., Desenvolvedor .NET (dez 2011 – abr 2015): softwares web, serviços Windows, sistemas legados e front-end, relatórios e procedures em SQL Server e MySQL
+
+### Formação
+
+- FIAP: Arquitetura de Sistemas .NET com Azure (2024 – 2025)
+- UNINOVE: Análise e Desenvolvimento de Sistemas (2022 – 2024)
+- FATEC São Caetano do Sul: Análise de Sistemas (2009 – 2012)
+- UNINOVE: Gestão em Redes de Computadores (2008 – 2010)
+- Cursos (Impacta Certificações e BFBiz): SQL Server 2008, Programação Orientada a Objeto, C# Módulos I e II, Programming in C# with Microsoft VS 2010, Developing Data Access Solutions, Developing ASP.NET MVC 4 Web Applications
+
+### Tecnologias e idiomas
+
+- Tecnologias: C#, .NET, ASP.NET MVC, .NET Core, SQL Server, PostgreSQL, MySQL, Azure, C++, Delphi, JavaScript, Python
+- Idiomas: português (nativo), inglês (intermediário)
+
+## Páginas
+
+- [Currículo](/#curriculo): experiência, formação, tecnologias e contato em texto
+- [Jogo](/): o currículo como fase de plataforma
+
+## Código
+
+- [hondanews.com](https://github.com/ghonda/hondanews.com): código deste site, em JavaScript com Next.js e PostgreSQL
+- [Fiap5NETT](https://github.com/ghonda/Fiap5NETT): repositório em C#
+- [MM-SOLID](https://github.com/ghonda/MM-SOLID): repositório em C#
+- [DesignerPatters](https://github.com/ghonda/DesignerPatters): repositório em C#
+
+## Contato
+
+- [E-mail](mailto:guilhermehonda@gmail.com): guilhermehonda@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/guilherme-honda): perfil profissional
+- [GitHub](https://github.com/ghonda): repositórios públicos
