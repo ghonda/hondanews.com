@@ -66,8 +66,8 @@ async function markTokenAsUsed(activationTokenId) {
         const results = await database.query({
             text: `
       UPDATE user_activation_tokens
-      SET used_at = timezone('UTC', NOW()),
-      updated_at = timezone('UTC', NOW())
+      SET used_at = NOW(),
+      updated_at = NOW()
       WHERE id = $1
       RETURNING *;
     `,
